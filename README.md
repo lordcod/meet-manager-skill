@@ -2,6 +2,17 @@
 
 Навык `meet-manager` помогает работать с базами соревнований по плаванию. [Карта задач](skills/meet-manager/SKILL.md) ведёт к [тематическим материалам](skills/meet-manager/INDEX.md). Для работы с MDB могут понадобиться драйверы Jet/DAO, SwimTab и Splash Meet Manager. Они устанавливаются отдельно.
 
+## Установка из приватного репозитория
+
+Для установки нужен доступ к репозиторию через GitHub. Если Git ещё не настроен, выполните `gh auth login` и `gh auth setup-git`.
+
+```powershell
+npx skills add lordcod/meet-manager-skill --skill meet-manager -g -a codex -y
+npx skills update meet-manager -g
+```
+
+Первая команда устанавливает навык, вторая обновляет его из GitHub. Для ChatGPT скачайте [meet-manager.zip из последнего выпуска](https://github.com/lordcod/meet-manager-skill/releases/latest/download/meet-manager.zip).
+
 ## Установка и обновление из локальной папки
 
 Откройте PowerShell в корне этого репозитория и выполните команду. После изменения исходников повторите её, чтобы обновить установленную копию.
