@@ -1,0 +1,4 @@
+interface:
+  display_name: "Splash Meet Manager"
+  short_description: "Соревнования, заявки, результаты и ошибки MDB"
+  default_prompt: "Используй $meet-manager, чтобы разобраться с соревнованием в Splash Meet Manager и подобрать нужные разделы справочника."
